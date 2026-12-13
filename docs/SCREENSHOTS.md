@@ -1,10 +1,10 @@
 # Screenshot shot list
 
-The README already shows these as full-width **Highlights**: Fix Font, Draw Glyph, Lessons.
-The Library, Specimen, Discover and Lessons page screens are in **More Screenshots** at the bottom.
+The README shows three full-width **Highlights** at the top: Fix Font, Draw Glyph, Lessons.
+Every screenshot also appears right after the feature it shows.
 
-Each feature section also has a hidden image slot. To use one, save your PNG in `assets/screenshots/features/` with the filename below,
-then un-hide it by replacing the HTML comment with the image line it contains (or ask Claude to wire it in).
+Features without a screenshot yet have a hidden image slot. To use one, save your PNG in `assets/screenshots/features/` with the filename below,
+then replace the HTML comment with the image line it contains (or ask Claude to wire it in).
 
 | # | Feature | File name | Status |
 | --- | --- | --- | --- |

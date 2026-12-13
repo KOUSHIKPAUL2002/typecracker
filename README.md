@@ -61,7 +61,7 @@ Hover or click any part of a letter to see its name (stem, bowl, counter and mor
 
 <img src="assets/screenshots/highlight-3-lessons.png" alt="Lessons: interactive anatomy of a letter with part labels" width="100%">
 
-_More screens are in [More Screenshots](#more-screenshots) at the bottom._
+_More screens appear right after their features below._
 
 ---
 
@@ -93,7 +93,6 @@ Typecracker started from the open-source font manager [tuna-fonts](https://githu
 - [Building from Source & Running Tests](#building-from-source--running-tests)
 - [Project Structure](#project-structure)
 - [Third-Party Notices & Credits](#third-party-notices--credits)
-- [More Screenshots](#more-screenshots)
 - [Contributing & Support](#contributing--support)
 - [About](#about)
 
@@ -117,7 +116,7 @@ Full guide with troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
 ### 1. Font Library & Manager
 - **Views & Filtering:** Browse fonts in **List** or **Grid** layouts with **All / Active / Inactive** filters, search (`Ctrl+F`), custom preview text, dynamic specimen sizing (`10–96` slider or `Ctrl + Scroll`), and automatic category grouping (`Sans`, `Serif`, `Script`, `Display`, `Mono`, `Other`).
 
-<!-- IMAGE 01 (hidden slot): add ![Views & Filtering](assets/screenshots/features/01-views-filtering.png) here -->
+<img src="assets/screenshots/library-installed.png" alt="Library: installed fonts in grid view" width="100%">
 
 - **One-Click Activation & Collections:** Toggle individual fonts (`Space`) or multi-select batches (`Ctrl+A`), star **Favorites**, organize custom **Collections** via drag-and-drop, and compare **2–4 font families** side by side.
 
@@ -133,7 +132,7 @@ Full guide with troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
 
 - **Discover Google Fonts:** Browse Google Fonts locally using a 7-day offline cache (`fonts.google.com/metadata/fonts`) and install directly with live download progress.
 
-<!-- IMAGE 05 (hidden slot): add ![Discover Google Fonts](assets/screenshots/features/05-google-fonts.png) here -->
+<img src="assets/screenshots/discover-google-fonts.png" alt="Discover tab: Google Fonts catalog" width="100%">
 
 - **System Font Protection:** Protects essential Windows fonts, locks system fonts unless unlocked in Settings, and supports restoring backed-up system font state.
 
@@ -142,7 +141,7 @@ Full guide with troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
 - **Specimen & Glyph Map:** Inspect character sets (click any character to copy), paragraph previews, file paths (**Show in File Explorer**), and jump straight into editing any style in **Font Studio**.
 
 
-<!-- IMAGE 07 (hidden slot): add ![Specimen & Glyph Map](assets/screenshots/features/07-specimen-glyph-map.png) here -->
+<img src="assets/screenshots/specimen.png" alt="Specimen page with a font at every size" width="100%">
 
 ### 2. Interactive Learning Center & Game Zone
 Includes **7 interactive learning modules** plus a dedicated **Game Zone** with locally saved high scores:
@@ -159,7 +158,7 @@ Includes **7 interactive learning modules** plus a dedicated **Game Zone** with 
 | **Final review** (`repaso`) | Mixed assessment covering every module |
 
 
-<!-- IMAGE 08 (hidden slot): add ![Learning Center (7 modules)](assets/screenshots/features/08-learning-center.png) here -->
+<img src="assets/screenshots/lessons-anatomy-page.png" alt="Lessons page: anatomy of a letter with a labeling quiz" width="60%">
 
 - **Game Zone Games:**
   - **Kern Match (`KerningGame`):** 10-round optical kerning challenge (`WAVE` through `QUARTZ`) with Space Bands visualizer, mouse/keyboard letter nudging, `Yours / Solution / Compare` toggle, and `0–100` scoring.
@@ -193,13 +192,13 @@ Includes **7 interactive learning modules** plus a dedicated **Game Zone** with 
   - **2. Word Spacing & Kerning:** Interactive sample phrase editor with clickable per-letter spacing controls (**Space before**, **Space after**, **Pair gap pills**) and whole-font spacing slider.
   - **3. Common Glyphs & Custom Glyphs:** Present vs missing tiles across Uppercase (`A–Z`), Lowercase (`a–z`), Digits (`0–9`), Punctuation, and active language templates, `+ Add & Draw` custom glyph input, plus batch Font Actions (**Slant / Italicize**, **Change Stroke Weight**, **Round to Grid**, **Auto-Build Missing Accents**).
 
-<!-- IMAGE 14 (hidden slot): add ![Guided Font Fixer Overview](assets/screenshots/features/14-font-fixer.png) here -->
+<img src="assets/screenshots/highlight-1-fix-font.png" alt="Fix Font: alignment check, word spacing and kerning editor" width="100%">
 
 - **Full-Viewport Vector Glyph Studio (`GlyphCanvas`):**
   - Y-up font-coordinate editor centered automatically via `ResizeObserver` with font-unit rulers, horizontal/vertical metric guides, neighbor context ghosts, draggable Advance Width knob, reusable UFO Components (+ `Decompose`), `OVERLAP_SIMPLE` flag, and unlimited backend Undo/Redo.
   - **Right Inspector Vector Tools:** `Add extrema`, `Simplify`, `Round int`, `Reverse contour winding`, Boolean `Merge` (`union`), `Subtract`, `Intersect`, `Skew ±8°`, `Thin -10` / `Bold +10`, Custom H/V Snap Guides, and sidebearing steppers.
 
-<!-- IMAGE 15 (hidden slot): add ![Full-Viewport Vector Glyph Studio](assets/screenshots/features/15-glyph-studio.png) here -->
+<img src="assets/screenshots/highlight-2-draw-glyph.png" alt="Draw Glyph: vector glyph canvas with metric guides and inspector tools" width="100%">
 
 - **Kerning & TTF Export (`SpacingExportView`, `writer.rs`):**
   - Imports OpenType `GPOS` PairAdjustment (Format 1 & Format 2) and legacy `kern` Format 0 tables; lets you drag/step pair kerning interactively, run pre-export validation, export `.ttf` files (`cubic` Beziers converted cleanly to `quadratic` TrueType splines via `write-fonts` + `kurbo`), verify via `ttf-parser`, or **Save & Install** directly into your Typecracker library.
@@ -402,26 +401,6 @@ typecracker/
 - **Bundled Interface Fonts (SIL OFL 1.1):** `Archivo`, `JetBrains Mono`, `Gochi Hand` (`licenses/OFL-1.1.txt`).
 - **Icons:** [Lucide Icons](https://lucide.dev/license) (ISC).
 - **Typography Terminology Credit:** Adapted in the Anatomy learning module from Fontsmith's *Typography Terms* guide under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `THIRD-PARTY-NOTICES.md`.
-
----
-
-## More Screenshots
-
-**Library:** your installed fonts in Grid view, with categories, collections and watched folders in the sidebar.
-
-<img src="assets/screenshots/library-installed.png" alt="Library: installed fonts in grid view" width="100%">
-
-**Specimen:** a font at every size, with edit font, add to favorites and deactivate.
-
-<img src="assets/screenshots/specimen.png" alt="Specimen page for a font" width="100%">
-
-**Discover:** browse and install Google Fonts.
-
-<img src="assets/screenshots/discover-google-fonts.png" alt="Discover tab: Google Fonts catalog" width="100%">
-
-**Lessons:** the Anatomy of a Letter lesson, with the labeling quiz below the interactive letter.
-
-<img src="assets/screenshots/lessons-anatomy-page.png" alt="Lessons page: anatomy of a letter with quiz" width="60%">
 
 ---
 
