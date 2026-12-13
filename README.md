@@ -13,14 +13,16 @@
   <img src="https://img.shields.io/badge/built%20with-Tauri%202%20%2B%20Svelte%205-orange" alt="Tauri 2 and Svelte 5">
 </p>
 
-<!-- SOCIAL LINKS: put your real URLs in, then delete this line and the closing line below
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://www.instagram.com/YOUR-HANDLE">Instagram</a> &nbsp;|&nbsp;
-  <a href="https://x.com/YOUR-HANDLE">X</a> &nbsp;|&nbsp;
-  <a href="https://YOUR-WEBSITE">Website</a>
+  <a href="https://www.linkedin.com/in/koushik-paul-/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://www.instagram.com/koushikpaul_5/">Instagram</a> &nbsp;|&nbsp;
+  <a href="https://x.com/STORM12288824">X</a> &nbsp;|&nbsp;
+  <a href="https://www.behance.net/koushikpaul5">Behance</a> &nbsp;|&nbsp;
+  <a href="https://dribbble.com/STORMKP1234567">Dribbble</a> &nbsp;|&nbsp;
+  <a href="https://login2koushik.myportfolio.com/work">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://kpaul8.gumroad.com/">Gumroad</a> &nbsp;|&nbsp;
+  <a href="https://beacons.ai/k.paul">All my links</a>
 </p>
--->
 
 ---
 
@@ -422,4 +424,4 @@ typecracker/
 
 Built by **KM Studio**, a freelance brand design and motion studio, on top of [tuna-fonts](https://github.com/atunfrito/tuna-fonts) (MIT).
 
-<!-- SOCIAL LINKS (same as the top): LinkedIn / Instagram / X / Website -->
+**Find me:** [LinkedIn](https://www.linkedin.com/in/koushik-paul-/) · [Instagram](https://www.instagram.com/koushikpaul_5/) · [X](https://x.com/STORM12288824) · [Behance](https://www.behance.net/koushikpaul5) · [Dribbble](https://dribbble.com/STORMKP1234567) · [Portfolio](https://login2koushik.myportfolio.com/work) · [Gumroad](https://kpaul8.gumroad.com/) · [All my links](https://beacons.ai/k.paul)
