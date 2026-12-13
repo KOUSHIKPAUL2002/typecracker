@@ -1,10 +1,28 @@
-<!-- BANNER SLOT: drop assets/banner.png (1600x500) here, then uncomment
-<p align="center"><img src="assets/banner.png" alt="Typecracker banner" width="100%"></p>
+<p align="center">
+  <img src="assets/icon.svg" alt="Typecracker icon" width="120">
+</p>
+
+<h1 align="center">Typecracker</h1>
+
+<p align="center"><b>A local-first Windows font manager, interactive typography learning studio, and non-destructive vector font editor.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-0.2.0-blue" alt="Version 0.2.0">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-lightgrey" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="License MIT">
+  <img src="https://img.shields.io/badge/built%20with-Tauri%202%20%2B%20Svelte%205-orange" alt="Tauri 2 and Svelte 5">
+</p>
+
+<!-- SOCIAL LINKS: put your real URLs in, then delete this line and the closing line below
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://www.instagram.com/YOUR-HANDLE">Instagram</a> &nbsp;|&nbsp;
+  <a href="https://x.com/YOUR-HANDLE">X</a> &nbsp;|&nbsp;
+  <a href="https://YOUR-WEBSITE">Website</a>
+</p>
 -->
 
-# Typecracker
-
-**A local-first Windows font manager, interactive typography learning studio, and non-destructive vector font editor.**
+---
 
 - **Current Version:** `0.2.0`
 - **Target Platform:** Windows 10 & Windows 11 (`x64`)
@@ -14,8 +32,6 @@
 > [!NOTE]
 > Typecracker keeps system fonts safe, works offline for font management, learning, and UFO font editing, and writes edits into isolated `.ufo` working copies before compiling `.ttf` builds.
 
-
-![Version](https://img.shields.io/badge/version-0.2.0-blue) ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-lightgrey) ![License](https://img.shields.io/badge/license-MIT-green) ![Built with](https://img.shields.io/badge/built%20with-Tauri%202%20%2B%20Svelte%205-orange)
 
 ---
 
@@ -53,14 +69,14 @@ Full guide with troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
 
 ## Screenshots
 
-_Screenshots and a short demo are being added._
+_Screenshots and a short demo are being added. Each feature below has its own image slot._
 
-<!-- SCREENSHOT SLOTS: add PNGs to assets/screenshots/ (shot list in docs/SCREENSHOTS.md), then uncomment
+<!-- HERO GALLERY: once the feature images exist, uncomment
 | Font Library | Learning Center |
 | --- | --- |
-| ![Font Library](assets/screenshots/01-library.png) | ![Learning Center](assets/screenshots/03-learn-anatomy.png) |
-| **Font Studio** | **Settings -> Updates** |
-| ![Font Studio](assets/screenshots/05-glyph-canvas.png) | ![Updates](assets/screenshots/08-settings-updates.png) |
+| ![Font Library](assets/screenshots/features/01-views-filtering.png) | ![Learning Center](assets/screenshots/features/08-learning-center.png) |
+| **Font Studio** | **Updates** |
+| ![Font Studio](assets/screenshots/features/15-glyph-studio.png) | ![Updates](assets/screenshots/features/18-updates.png) |
 
 <p align="center"><img src="assets/demo.gif" alt="Typecracker demo" width="80%"></p>
 -->
@@ -71,12 +87,47 @@ _Screenshots and a short demo are being added._
 
 ### 1. Font Library & Manager
 - **Views & Filtering:** Browse fonts in **List** or **Grid** layouts with **All / Active / Inactive** filters, search (`Ctrl+F`), custom preview text, dynamic specimen sizing (`10–96` slider or `Ctrl + Scroll`), and automatic category grouping (`Sans`, `Serif`, `Script`, `Display`, `Mono`, `Other`).
+
+<!-- IMAGE 01: replace the two quote lines below with ![Views & Filtering](assets/screenshots/features/01-views-filtering.png) -->
+> **Image: Views & Filtering**  
+> _Interface screenshot goes here._
+
 - **One-Click Activation & Collections:** Toggle individual fonts (`Space`) or multi-select batches (`Ctrl+A`), star **Favorites**, organize custom **Collections** via drag-and-drop, and compare **2–4 font families** side by side.
+
+<!-- IMAGE 02: replace the two quote lines below with ![One-Click Activation & Collections](assets/screenshots/features/02-activation-collections.png) -->
+> **Image: One-Click Activation & Collections**  
+> _Interface screenshot goes here._
+
 - **Drag-and-Drop Installation:** Drop `.ttf`, `.otf`, `.ttc`, or `.otc` files anywhere on the window to install per-user (no admin required) or for all users (via elevated helper).
+
+<!-- IMAGE 03: replace the two quote lines below with ![Drag-and-Drop Installation](assets/screenshots/features/03-drag-drop-install.png) -->
+> **Image: Drag-and-Drop Installation**  
+> _Interface screenshot goes here._
+
 - **Watched Folders:** Add folders watched live via OS file notifications; fonts remain available while Typecracker is open (including in system tray mode / `--oculta` on Windows startup).
+
+<!-- IMAGE 04: replace the two quote lines below with ![Watched Folders](assets/screenshots/features/04-watched-folders.png) -->
+> **Image: Watched Folders**  
+> _Interface screenshot goes here._
+
 - **Discover Google Fonts:** Browse Google Fonts locally using a 7-day offline cache (`fonts.google.com/metadata/fonts`) and install directly with live download progress.
+
+<!-- IMAGE 05: replace the two quote lines below with ![Discover Google Fonts](assets/screenshots/features/05-google-fonts.png) -->
+> **Image: Discover Google Fonts**  
+> _Interface screenshot goes here._
+
 - **System Font Protection:** Protects essential Windows fonts, locks system fonts unless unlocked in Settings, and supports restoring backed-up system font state.
+
+<!-- IMAGE 06: replace the two quote lines below with ![System Font Protection](assets/screenshots/features/06-system-font-protection.png) -->
+> **Image: System Font Protection**  
+> _Interface screenshot goes here._
+
 - **Specimen & Glyph Map:** Inspect character sets (click any character to copy), paragraph previews, file paths (**Show in File Explorer**), and jump straight into editing any style in **Font Studio**.
+
+
+<!-- IMAGE 07: replace the two quote lines below with ![Specimen & Glyph Map](assets/screenshots/features/07-specimen-glyph-map.png) -->
+> **Image: Specimen & Glyph Map**  
+> _Interface screenshot goes here._
 
 ### 2. Interactive Learning Center & Game Zone
 Includes **7 interactive learning modules** plus a dedicated **Game Zone** with locally saved high scores:
@@ -92,35 +143,95 @@ Includes **7 interactive learning modules** plus a dedicated **Game Zone** with 
 | **Pen tool & curves** (`pluma`) | Guided vector trace challenges + free sandbox (`PlumaLab`, `VectorCanvas`) + **Curve Shaper** (`ShapeGame`) |
 | **Final review** (`repaso`) | Mixed assessment covering every module |
 
+
+<!-- IMAGE 08: replace the two quote lines below with ![Learning Center (7 modules)](assets/screenshots/features/08-learning-center.png) -->
+> **Image: Learning Center (7 modules)**  
+> _Interface screenshot goes here._
+
 - **Game Zone Games:**
   - **Kern Match (`KerningGame`):** 10-round optical kerning challenge (`WAVE` through `QUARTZ`) with Space Bands visualizer, mouse/keyboard letter nudging, `Yours / Solution / Compare` toggle, and `0–100` scoring.
+
+<!-- IMAGE 09: replace the two quote lines below with ![Kern Match](assets/screenshots/features/09-kern-match.png) -->
+> **Image: Kern Match**  
+> _Interface screenshot goes here._
+
   - **Curve Shaper (`ShapeGame`):** 8 compound-filled Bezier letterform sculpting puzzles (`even-odd` counters), Peek target (`Space`), Practice vs Challenge mode, and `0–100` scoring.
+
+<!-- IMAGE 10: replace the two quote lines below with ![Curve Shaper](assets/screenshots/features/10-curve-shaper.png) -->
+> **Image: Curve Shaper**  
+> _Interface screenshot goes here._
+
   - **Pen Trace (`PlumaLab`):** 6 par-tracked anchor & Bezier handle tracing exercises with next-node guide rings and free vector sandbox.
+
+
+<!-- IMAGE 11: replace the two quote lines below with ![Pen Trace](assets/screenshots/features/11-pen-trace.png) -->
+> **Image: Pen Trace**  
+> _Interface screenshot goes here._
 
 ### 3. Font Studio (Fix Font, Draw Glyph & Kerning Export)
 - **Non-Destructive UFO Workflow:** Create blank projects from scratch or open a safe `.ufo` working copy of any installed `.ttf`, `.otf`, or `.ttc` style (stored under `<app_data>/proyectos/*.ufo`). Original Windows/user fonts stay untouched until you export or click **Save & Install**.
+
+<!-- IMAGE 12: replace the two quote lines below with ![Non-Destructive UFO Workflow](assets/screenshots/features/12-ufo-workflow.png) -->
+> **Image: Non-Destructive UFO Workflow**  
+> _Interface screenshot goes here._
+
 - **Language Templates & Printable Guide Sheets (`languageTemplates.js`):**
   - Selectable script packs: **English (Basic Latin)**, **Numbers & Currency**, **Spanish / French / Portuguese**, **German & Central Europe**, **Hindi / Devanagari**, **Cyrillic Starter**, and **Greek Starter** with live `%` completion bars.
   - Faint reference glyph guides in `This font`, `Sans (Archivo)`, `Handwriting (Gochi Hand)`, `Monospace (JetBrains Mono)`, or `Off`.
   - **Guide Sheet Export:** Generates printable A4 template grids containing ruled cap-height, x-height, baseline, and Unicode hex boxes for all characters in selected packs (on Windows desktop, prompts native Save dialog for `.html` and opens it in your browser for Print / Save PDF).
+
+<!-- IMAGE 13: replace the two quote lines below with ![Language Templates & Printable Guide Sheets](assets/screenshots/features/13-language-templates.png) -->
+> **Image: Language Templates & Printable Guide Sheets**  
+> _Interface screenshot goes here._
+
 - **Guided Font Fixer Overview (`FontFixerOverview`):**
   - Editable **Saved Font Name** & **Style** badge.
   - **1. Font Alignment & Kerning Check:** Scans glyph bounds (`LSB`, `RSB`, baseline, top height, winding), optical kerning pairs, and word space width (`space`) with 1-click alignment, pair kerning, and word-space fixes.
   - **2. Word Spacing & Kerning:** Interactive sample phrase editor with clickable per-letter spacing controls (**Space before**, **Space after**, **Pair gap pills**) and whole-font spacing slider.
   - **3. Common Glyphs & Custom Glyphs:** Present vs missing tiles across Uppercase (`A–Z`), Lowercase (`a–z`), Digits (`0–9`), Punctuation, and active language templates, `+ Add & Draw` custom glyph input, plus batch Font Actions (**Slant / Italicize**, **Change Stroke Weight**, **Round to Grid**, **Auto-Build Missing Accents**).
+
+<!-- IMAGE 14: replace the two quote lines below with ![Guided Font Fixer Overview](assets/screenshots/features/14-font-fixer.png) -->
+> **Image: Guided Font Fixer Overview**  
+> _Interface screenshot goes here._
+
 - **Full-Viewport Vector Glyph Studio (`GlyphCanvas`):**
   - Y-up font-coordinate editor centered automatically via `ResizeObserver` with font-unit rulers, horizontal/vertical metric guides, neighbor context ghosts, draggable Advance Width knob, reusable UFO Components (+ `Decompose`), `OVERLAP_SIMPLE` flag, and unlimited backend Undo/Redo.
   - **Right Inspector Vector Tools:** `Add extrema`, `Simplify`, `Round int`, `Reverse contour winding`, Boolean `Merge` (`union`), `Subtract`, `Intersect`, `Skew ±8°`, `Thin -10` / `Bold +10`, Custom H/V Snap Guides, and sidebearing steppers.
+
+<!-- IMAGE 15: replace the two quote lines below with ![Full-Viewport Vector Glyph Studio](assets/screenshots/features/15-glyph-studio.png) -->
+> **Image: Full-Viewport Vector Glyph Studio**  
+> _Interface screenshot goes here._
+
 - **Kerning & TTF Export (`SpacingExportView`, `writer.rs`):**
   - Imports OpenType `GPOS` PairAdjustment (Format 1 & Format 2) and legacy `kern` Format 0 tables; lets you drag/step pair kerning interactively, run pre-export validation, export `.ttf` files (`cubic` Beziers converted cleanly to `quadratic` TrueType splines via `write-fonts` + `kurbo`), verify via `ttf-parser`, or **Save & Install** directly into your Typecracker library.
 
+
+<!-- IMAGE 16: replace the two quote lines below with ![Kerning & TTF Export](assets/screenshots/features/16-kerning-export.png) -->
+> **Image: Kerning & TTF Export**  
+> _Interface screenshot goes here._
+
 ### 4. Settings, Shortcuts & Auto-Updater
 - **Settings (`Ajustes.svelte`):** Light/Dark theme, per-user vs all-users font install default, default startup tab (`Installed` / `Favorites`), close button behavior (`Keep in tray` / `Quit`), **Start with Windows**, System font lock & visibility toggles, System font backup restore, Language (`English` / `Español`), and Default sample text.
+
+<!-- IMAGE 17: replace the two quote lines below with ![Settings](assets/screenshots/features/17-settings.png) -->
+> **Image: Settings**  
+> _Interface screenshot goes here._
+
 - **Updates (`Settings -> Updates`):**
   - Displays current installed version (`v0.2.0`), update status, **Check now** button, **Check for updates on startup** toggle, and a chronological **Update History** timeline showing release versions, dates, and feature changelogs.
   - Supports configurable update sources: **GitHub Releases** (`owner/repo` or URL), custom **HTTPS `latest.json` feeds**, **Local release folders**, or direct **`Install .exe...`** NSIS setup file selection (`src-tauri/src/updater.rs`).
   - Validates Windows PE binary signature (`MZ`) and optional SHA-256 checksums, streams download progress (`%`), preserves window reopen state, runs silent NSIS install (`/S`), and relaunches the updated desktop app automatically.
+
+<!-- IMAGE 18: replace the two quote lines below with ![Updates](assets/screenshots/features/18-updates.png) -->
+> **Image: Updates**  
+> _Interface screenshot goes here._
+
 - **Shortcuts:** Rebind global library shortcuts directly in **Settings -> Shortcuts**.
+
+
+<!-- IMAGE 19: replace the two quote lines below with ![Shortcuts](assets/screenshots/features/19-shortcuts.png) -->
+> **Image: Shortcuts**  
+> _Interface screenshot goes here._
 
 ---
 
@@ -299,4 +410,5 @@ typecracker/
 ## About
 
 Built by **KM Studio**, a freelance brand design and motion studio, on top of [tuna-fonts](https://github.com/atunfrito/tuna-fonts) (MIT).
-<!-- TODO: add website / Instagram / email -->
+
+<!-- SOCIAL LINKS (same as the top): LinkedIn / Instagram / X / Website -->
