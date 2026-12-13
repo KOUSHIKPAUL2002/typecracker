@@ -65,6 +65,12 @@ _More screens appear right after their features below._
 
 ---
 
+## Why I built this
+
+I built Typecracker to solve my own problems as a working designer, and I'm releasing it as open source in case it solves yours too. It reflects the way I work, and it will keep growing as I keep using it.
+
+---
+
 ## Built on tuna-fonts, with new tools
 
 Typecracker started from the open-source font manager [tuna-fonts](https://github.com/atunfrito/tuna-fonts) by atunfrito (MIT). It keeps that foundation and adds three things:
@@ -78,6 +84,7 @@ Typecracker started from the open-source font manager [tuna-fonts](https://githu
 ## Table of Contents
 
 - [Highlights](#highlights)
+- [Why I built this](#why-i-built-this)
 - [Built on tuna-fonts, with new tools](#built-on-tuna-fonts-with-new-tools)
 - [Download & Install](#download--install)
 - [Features](#features)
