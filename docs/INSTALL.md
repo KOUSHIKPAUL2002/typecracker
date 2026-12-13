@@ -8,7 +8,7 @@
 
 ## Install
 
-1. Go to the [Releases page](../../releases/latest) and download `Typecracker_<version>_x64-setup.exe`.
+1. Go to the [Releases page](https://github.com/KOUSHIKPAUL2002/typecracker/releases/latest) and download `Typecracker_<version>_x64-setup.exe`.
 2. Optional: check the download. In PowerShell, run:
    ```powershell
    Get-FileHash .\Typecracker_<version>_x64-setup.exe -Algorithm SHA256

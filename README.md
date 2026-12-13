@@ -292,7 +292,7 @@ typecracker/
 
 ## Contributing & Support
 
-- Found a bug or have an idea? Open an [issue](../../issues) (templates included).
+- Found a bug or have an idea? Open an [issue](https://github.com/KOUSHIKPAUL2002/typecracker/issues) (templates included).
 - Want to send code? Read [CONTRIBUTING.md](CONTRIBUTING.md) first. UI text must be added to both the English and Spanish dictionaries.
 - Maintainers: release steps are in [docs/RELEASING.md](docs/RELEASING.md).
 
