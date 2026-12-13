@@ -35,8 +35,19 @@
 
 ---
 
+## Built on tuna-fonts, with new tools
+
+Typecracker started from the open-source font manager [tuna-fonts](https://github.com/atunfrito/tuna-fonts) by atunfrito (MIT). It keeps that foundation and adds three things:
+
+- **Learning Center:** a dedicated section where people learn the parts of typography, from the anatomy of a letter to lines, families, spacing, weight and curves.
+- **Practice zone:** at the end of the lessons, people practice spacing and kerning and do small fixing exercises with three games (Kern Match, Curve Shaper, Pen Trace).
+- **Font Studio:** people edit a font to fit their needs, fixing its alignment and spacing, adjusting kerning, and drawing or editing glyphs, without changing the original font.
+
+---
+
 ## Table of Contents
 
+- [Built on tuna-fonts, with new tools](#built-on-tuna-fonts-with-new-tools)
 - [Download & Install](#download--install)
 - [Screenshots](#screenshots)
 - [Features](#features)
